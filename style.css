@@ -4,9 +4,9 @@ html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
 nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 18px 12px;backdrop-filter:blur(14px);background:rgba(0,0,0,.6)}
-.lg{height:44px;mix-blend-mode:screen;display:block}.fg{height:110px;filter:drop-shadow(0 0 14px rgba(255,106,19,.7));display:block;margin:0 auto 14px}.hero .in{text-shadow:0 2px 14px #000}
+.lg{height:80px;mix-blend-mode:screen;display:block}.fg{height:110px;filter:drop-shadow(0 0 14px rgba(255,106,19,.7));display:block;margin:0 auto 14px}.hero .in{text-shadow:0 2px 14px #000}
 nav a,nav button{color:var(--tx);text-decoration:none;font-size:14px;margin-left:12px;background:none;border:0;cursor:pointer}
-#notice{position:fixed;top:calc(56px + env(safe-area-inset-top,0px));left:0;right:0;z-index:19;background:var(--ac);color:#000;text-align:center;font-weight:700;font-size:13px;padding:6px 10px;display:none}
+#notice{position:fixed;top:calc(85px + env(safe-area-inset-top,0px));left:0;right:0;z-index:19;background:var(--ac);color:#000;text-align:center;font-weight:700;font-size:13px;padding:6px 10px;display:none}
 .hero{position:relative;height:100svh;min-height:560px;display:flex;align-items:flex-end}
 #c{position:absolute;inset:0;width:100%;height:100%}
 .hero .in{position:relative;z-index:2;padding:0 20px 56px;max-width:720px;pointer-events:none}
